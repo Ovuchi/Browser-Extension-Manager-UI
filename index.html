@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Extension Manager Extension</title>
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <img class="logo" src="./assets/images/logo.svg" alt="website logo" />
+        <button id="theme-toggle">
+          <img
+            id="moon-icon"
+            src="./assets/images/icon-moon.svg"
+            alt="moon icon"
+          />
+        </buton>
+      </div>
+    </header>
+
+    <main>
+      <div class="heading">
+        <div class="text"><h1>Extensions List</h1></div>
+        <div class="status">
+          <button class="btn current text-pri btn-all">All</button>
+          <button class="btn text-pri btn-active">Active</button>
+          <button class="btn text-pri btn-inactive">Inactive</button>
+        </div>
+      </div>
+
+      <div class="extensions">
+        <div class="ex ex1 active">
+          <div class="top">
+            <div class="image">
+              <img src="./assets/images/logo-devlens.svg" alt="lens" />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">DevLens</h3>
+              <p class="text-sec">
+                Quickly inspect page layouts and visualize element boundaries.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex2 active">
+          <div class="top">
+            <div class="image">
+              <img src="./assets/images/logo-style-spy.svg" alt="style spy" />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">StyleSpy</h3>
+              <p class="text-sec">
+                Instantly analyze and copy CSS from any webpage element.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex3 inactive">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-speed-boost.svg"
+                alt="speed boost"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">SpeedBoost</h3>
+              <p class="text-sec">
+                Optimizes browser resource usage to accelerate page loading.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex4 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-json-wizard.svg"
+                alt="json wizard"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">JSONWizard</h3>
+              <p class="text-sec">
+                Formats, validates, and prettifies JSON responses in-browser.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex5 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-tab-master-pro.svg"
+                alt="tab master"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">TabMaster Pro</h3>
+              <p class="text-sec">
+                Organizes browser tabs into groups and sessions.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex6 inactive">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-viewport-buddy.svg"
+                alt="viewport buddy"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">ViewPortBuddy</h3>
+              <p class="text-sec">
+                Simulates various screen resolutions directly within the
+                browser.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex7 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-markup-notes.svg"
+                alt="markup notes"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">MarkUp Notes</h3>
+              <p class="text-sec">
+                Enables annotation and notes directly onto webpages for
+                collaborative debugging.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex8 inactive">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-grid-guides.svg"
+                alt="grid guides"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">GridGuides</h3>
+              <p class="text-sec">
+                Overlay customizable grids and alignment guides on any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex9 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-palette-picker.svg"
+                alt="palette picker"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">Palette Picker</h3>
+              <p class="text-sec">
+                Instantly extracts color palettes from any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex10 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-link-checker.svg"
+                alt="link checker"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">LinkChecker</h3>
+              <p class="text-sec">
+                Scans and highlights broken links on any page.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex11 inactive">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-dom-snapshot.svg"
+                alt="DOM snapshot"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">DOM Snapshot</h3>
+              <p class="text-sec">Capture and export DOM structures quickly.</p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ex ex12 active">
+          <div class="top">
+            <div class="image">
+              <img
+                src="./assets/images/logo-console-plus.svg"
+                alt="consoleplus"
+              />
+            </div>
+            <div class="side">
+              <h3 class="text-pri">ConsolePlus</h3>
+              <p class="text-sec">
+                Enhanced developer console with advanced filtering and logging.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="btn remove">Remove</button>
+            <label class="switch">
+              <input type="checkbox" />
+              <span class="slider round"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
