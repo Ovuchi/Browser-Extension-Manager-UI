@@ -46,7 +46,7 @@ design\iPhone-11-PRO-127.0.0.1.png
 
 ### What I learned
 
-I learned about the forEch tag, and also the e function.
+I learned about the forEach tag, and also the e function.
 To see how you can add code snippets, see below:
 
 ### Continued development
